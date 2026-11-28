@@ -1,0 +1,63 @@
+/* Page background */
+body {
+  background-color: #ff7f50; 
+  font-family: "Times New Roman", Times, serif;
+}
+
+/* Class selector for headings */
+.head {
+  color: #00008b; 
+}
+
+/* ID selector for h2 background */
+#bglime {
+  background-color: #66ff66; 
+}
+
+/* Descendant selector for red "head" inside h2 */
+h2 span {
+  color: red;
+}
+
+/* Element selector for p tags */
+p {
+  color: white;
+  font-size: 20px;
+}
+
+/* ID selector overriding p color */
+#para {
+  color: green;
+  font-size: 16px;
+}
+
+/* Descendant selector for black "paragraph" inside p */
+p span {
+  color: black;
+  font-size: 24px;
+}
+
+/* Unordered list text color */
+ul li {
+  color: white;
+}
+
+/* Attribute selectors to style <a> tags without class, id, or inline CSS */
+a[href*="upskillmafia"] {
+  background-color: yellow;
+  color: green;
+}
+
+a[href*="google"] {
+  background-color: blue;
+  color: red;
+}
+
+/* Pseudo-class selectors for specific ordered list items */
+ol li:nth-child(2) {
+  color: blue;
+}
+
+ol li:nth-child(3) {
+  color: red;
+}
